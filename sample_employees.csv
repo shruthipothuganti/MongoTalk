@@ -1,0 +1,21 @@
+id,name,age,department,salary,city,country,join_date,experience_years,rating
+1,Alice Johnson,29,Engineering,85000,Hyderabad,India,2021-03-15,5,4.8
+2,Bob Smith,34,Marketing,62000,Mumbai,India,2019-07-22,8,4.2
+3,Carol White,27,Design,71000,Bangalore,India,2022-01-10,3,4.6
+4,David Lee,41,Engineering,110000,Pune,India,2017-05-30,12,4.9
+5,Emma Brown,32,HR,55000,Chennai,India,2020-11-01,7,4.1
+6,Frank Wilson,38,Engineering,98000,Hyderabad,India,2018-02-14,11,4.7
+7,Grace Kim,25,Design,67000,Bangalore,India,2023-06-05,2,4.5
+8,Henry Davis,45,Management,135000,Mumbai,India,2015-09-12,18,4.8
+9,Isla Martin,30,Marketing,59000,Delhi,India,2021-08-20,6,3.9
+10,James Garcia,36,Engineering,92000,Pune,India,2019-03-03,10,4.6
+11,Kate Wilson,28,HR,52000,Chennai,India,2022-09-19,4,4.3
+12,Leo Anderson,33,Engineering,88000,Hyderabad,India,2020-04-07,8,4.5
+13,Mia Thomas,31,Marketing,64000,Delhi,India,2021-01-25,7,4.4
+14,Noah Jackson,40,Management,125000,Mumbai,India,2016-12-08,16,4.7
+15,Olivia Harris,26,Design,69000,Bangalore,India,2023-02-14,2,4.6
+16,Paul Martinez,37,Engineering,95000,Pune,India,2018-06-30,10,4.8
+17,Quinn Taylor,29,HR,54000,Chennai,India,2022-04-11,5,4.0
+18,Rachel Moore,43,Management,140000,Hyderabad,India,2014-08-22,19,4.9
+19,Sam Clark,24,Design,63000,Bangalore,India,2023-11-01,1,4.2
+20,Tara Lewis,35,Engineering,99000,Mumbai,India,2019-10-15,9,4.7

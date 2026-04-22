@@ -1,0 +1,33 @@
+{
+  "name": "mongotalk",
+  "version": "1.0.0",
+  "description": "MongoTalk - Natural Language Interface for MongoDB Databases",
+  "main": "index.js",
+  "scripts": {
+    "install-all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm start\"",
+    "start": "concurrently \"cd backend && npm start\" \"cd frontend && npm start\"",
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "test": "cd backend && npm test && cd ../frontend && CI=true npm test -- --watchAll=false"
+  },
+  "keywords": [
+    "mongodb",
+    "natural-language",
+    "nlp",
+    "openai",
+    "mern",
+    "react",
+    "express",
+    "nodejs"
+  ],
+  "author": "Harish Kandi",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
